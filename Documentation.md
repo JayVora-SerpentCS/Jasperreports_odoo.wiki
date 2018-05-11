@@ -8,7 +8,7 @@
 * After installing the jasper_reports module, from Odoo interface, go to 
 * Company -> Jasper Configuration and add your Java executable path there.
 
-![JAVA PATH](/jasper_reports/static/description/java_path.png)
+![JAVA PATH](https://github.com/JayVora-SerpentCS/Jasperreports_odoo/blob/11.0/jasper_reports/static/description/java_path.png)
 
 # Example :
 # Creating Jasper Report for Sale Order:
@@ -17,7 +17,7 @@
 2. For example, if we want to create Jasper Report for Sale Order, we will select Quotation model and give the depth of 2 and click on Create.
 3. This will create a Quotation_template.xml file which we will be used for Report Design.
 
-![DATA TEMPLATE](https://drive.google.com/open?id=1Z2PlYWYy9YXOv3EpIkjq2JbWuWkzyMbo)
+![DATA TEMPLATE](https://github.com/JayVora-SerpentCS/Jasperreports_odoo/blob/11.0/jasper_reports/static/description/data_template.png)
 
 ## Design report in Jasper Studio
 ### Create a Data Adapter
