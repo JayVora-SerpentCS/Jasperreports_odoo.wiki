@@ -161,15 +161,17 @@ And set Version to **JasperReport 3.5.1**
 ![JASPER STUDIO CONFIGURATION](https://drive.google.com/open?id=1Z2PlYWYy9YXOv3EpIkjq2JbWuWkzyMbo)
 
 ## Print the Jasper report from button or wizard:
-You can print the report from button or wizard by creating a method that returns a dictionary with the type of ir.actions.report, report_name, and report_type as Jasper.
+You can print the report from button or wizard by creating a method that returns a dictionary with the type of ir.actions.the report, report_name, and report_type as Jasper.
 
 For example, In your xml file, you can define a button as follows: 
 
-`<button string='Print Invoice' name="print_invoice" type="object" class="btn-primary"/>`
+```xml
+<button string='Print Invoice' name="print_invoice" type="object" class="btn-primary"/>
+```
 
 And the method should be as follows:
 
-```
+```python
 def print_invoice(self):
     context = dict(self._context)
     context['active_ids'] = self._context.get('active_ids', [])
@@ -185,10 +187,12 @@ def print_invoice(self):
 In Jasper Report, you can create and print the parameter by doing following steps:
 
 1. Create a Parameter in your .jrxml file: \
-`<parameter name="customer_name" class="java.lang.The string"/>`
+```xml
+<parameter name="customer_name" class="java.lang.The string"/>
+```
 
 2. Print the parameter in your jrxml file: \
-```
+```xml
 <textField isBlankWhenNull="true">
     <reportElement x="63" y="16" width="200" height="20" />
     <textElement verticalAlignment="Middle">
@@ -200,10 +204,12 @@ In Jasper Report, you can create and print the parameter by doing following step
 ```
 
 3. Now we have to define a button in Odoo .xml file:
-`<button name="print_jasper_sale_order" type="object" class="btn-info" string="Print Sale Order" />`
+```xml
+<button name="print_jasper_sale_order" type="object" class="btn-info" string="Print Sale Order" />
+```
 
 4. And the method which will be called is:
-```
+```python
 def print_jasper_sale_order(self):
 data = {}
     data.update({'parameters': {
@@ -227,7 +233,7 @@ In Jasper Studio, there are bands as shown below
 
 ![JASPER STUDIO BANDS](https://drive.google.com/open?id=1Z2PlYWYy9YXOv3EpIkjq2JbWuWkzyMbo)
 
-    By default, the record in detail band is set to be repeated so if want to print the record which has more than one value than you have to put it in Detail 1 band.
+By default, the record in detail band is set to be repeated so if want to print the record which has more than one value than you have to put it in Detail 1 band.
 
 * If you want to print the value only once in detail band, you can do it by Select that field than go to its property in the right sidebar, find and uncheck the Print Repeated Values checkbox. 
 
