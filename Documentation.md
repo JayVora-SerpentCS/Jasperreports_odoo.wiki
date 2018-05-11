@@ -24,7 +24,7 @@
 ### Create a Data Adapter
 1. Now we will design our report in Jasper Studio. First, we will create a Data Adapter in Jasper Studio.
 
-![JASPER STUDIO](https://preview.ibb.co/cnf3gJ/Jasper_Studio_1.png)
+![JASPER STUDIO](https://image.ibb.co/cnf3gJ/Jasper_Studio_1.png)
 
 ![DATA ADAPTER](https://image.ibb.co/fc3nad/Jasper_Studio_29.png)
 
@@ -42,23 +42,23 @@
 
 ![CREATE REPORT BUTTON](https://image.ibb.co/gvzh8y/Jasper_Studio_30.png)
 
-![NEW REPORT WIZARD](https://preview.ibb.co/jLgb1J/Jasper_Studio_4.png)
+![NEW REPORT WIZARD](https://image.ibb.co/jLgb1J/Jasper_Studio_4.png)
 
 2. Give the report file name and save path and click on Next.
 
-![REPORT NAME](https://preview.ibb.co/m69UMJ/Jasper_Studio_5.png)
+![REPORT NAME](https://image.ibb.co/m69UMJ/Jasper_Studio_5.png)
 
 3. Select the Data Adapter which we created and double click on the record in the node (this will get all the fields of the record) and click on Next.
 
-![DATA SOURCE](https://preview.ibb.co/fk8OgJ/Jasper_Studio_6.png)
+![DATA SOURCE](https://image.ibb.co/fk8OgJ/Jasper_Studio_6.png)
 
 4. Now add the fields which you want in your report and click on Next.
 
-![FIELDS](https://preview.ibb.co/fO1Xad/Jasper_Studio_7.png)
+![FIELDS](https://image.ibb.co/fO1Xad/Jasper_Studio_7.png)
 
 5. Select the fields that you want to be in a Group (this step is optional) and click Next.
 
-![GROUP BY](https://preview.ibb.co/ddpUMJ/Jasper_Studio_8.png)
+![GROUP BY](https://image.ibb.co/ddpUMJ/Jasper_Studio_8.png)
 
 6. As you can see, now our report has been created click on Finish.
 
@@ -66,7 +66,7 @@
 
 7. After the report has been loaded, you can now design your report.
 
-![STUDIO LAYOUT](https://preview.ibb.co/hE8Cad/Jasper_Studio_10.png)
+![STUDIO LAYOUT](https://image.ibb.co/hE8Cad/Jasper_Studio_10.png)
 
 8. You can drag and drop palettes available on the right sidebar.
 
@@ -87,19 +87,19 @@
 
 2.  Create a new record and fill the appropriate fields. Jasper Report gives the feature that you can print the report in many formats available in Jasper Output field.
 
-![JASPER FROM VIEW](https://preview.ibb.co/cRPJFd/Jasper_Studio_15.png)
+![JASPER FROM VIEW](https://image.ibb.co/cRPJFd/Jasper_Studio_15.png)
 
 3. Attach the jrxml file and set Default to True in order to make it a default report.
 
-![ATTACH jrxml FILE](https://preview.ibb.co/gCipMJ/Jasper_Studio_16.png)
+![ATTACH jrxml FILE](https://image.ibb.co/gCipMJ/Jasper_Studio_16.png)
 
 4. Save the record and go to the Sale Order and open the record that you want to print the report for and click on the print menu. 
 
-![SAVE RECORD](https://preview.ibb.co/hu978y/Jasper_Studio_17.png)
+![SAVE RECORD](https://image.ibb.co/hu978y/Jasper_Studio_17.png)
 
 5. You will find the option there with the name you defined for report click on that option and the report will be printed as per given format.
 
-![PRINT REPORT](https://preview.ibb.co/hfLQvd/Jasper_Studio_18.png)
+![PRINT REPORT](https://image.ibb.co/hfLQvd/Jasper_Studio_18.png)
 
 # Issues and Solutions:
 ## Creating Jasper Report with relation fields:
@@ -111,12 +111,12 @@ The following steps demonstrate how to create a Jasper Report with relational fi
 
 2. Now create Data Adapter in Jasper Studio with this XML data template.
 
-![DATA ADAPTER](https://preview.ibb.co/m69UMJ/Jasper_Studio_5.png)
-![DATA ADAPTER](https://preview.ibb.co/fk8OgJ/Jasper_Studio_6.png)
+![DATA ADAPTER](https://image.ibb.co/m69UMJ/Jasper_Studio_5.png)
+![DATA ADAPTER](https://image.ibb.co/fk8OgJ/Jasper_Studio_6.png)
 
 3. Create a new JasperReport with this Data Adapter and add the fields. (It will not show relational fields at the time).
 
-![STUDIO LAYOUT](https://preview.ibb.co/hE8Cad/Jasper_Studio_10.png)
+![STUDIO LAYOUT](https://image.ibb.co/hE8Cad/Jasper_Studio_10.png)
 
 4. Now select the main report element from outline panel in the left sidebar and find the Edit Query, filter and sort options button from Properties panel on the right sidebar.
 
@@ -125,7 +125,7 @@ The following steps demonstrate how to create a Jasper Report with relational fi
 
 5. Here you can see all the fields including relational fields too. You can drag the required field and drop it to the fields tab given below it. The below panel shows the fields which were included at the time of creating the report from the data adapter
 
-![DATA DESIGN](https://preview.ibb.co/eSwn8y/Jasper_Studio_22.png)
+![DATA DESIGN](https://image.ibb.co/eSwn8y/Jasper_Studio_22.png)
 
 6. Now you can use these fields in your report.
 ## Print Float values in the report:
@@ -133,7 +133,7 @@ In Jasper Report, when you try to print the float value, it will be printed in 0
 
 1. Go to Jasper Studio and double click on the field that you want to convert into the float. It will open Expression editor of the field.
 
-![EXPRESSION EDITOR](https://preview.ibb.co/eNbLTy/Jasper_Studio_23.png)
+![EXPRESSION EDITOR](https://image.ibb.co/eNbLTy/Jasper_Studio_23.png)
 
 2. Now to convert it to a float value, we have to replace it with<br/>
 _**Float.valueOf( $F{ field_name} )**_<br/>
@@ -150,7 +150,7 @@ And click on Finish.
 When you find the following error :
 _Attribute \'uuid\' is not allowed to appear in element \'jasperReport\'_
 
-![UUID ERROR](https://preview.ibb.co/j2TCad/Jasper_Studio_25.png)
+![UUID ERROR](https://image.ibb.co/j2TCad/Jasper_Studio_25.png)
 
 This error can be resolved by 2 ways
 
@@ -159,7 +159,7 @@ This error can be resolved by 2 ways
 **Windows -> Preferences -> Jaspersoft Studio -> Compatibility** \
 And set Version to **JasperReport 3.5.1**
 
-![JASPER STUDIO CONFIGURATION](https://preview.ibb.co/cmk0vd/Jasper_Studio_26.png)
+![JASPER STUDIO CONFIGURATION](https://image.ibb.co/cmk0vd/Jasper_Studio_26.png)
 
 ## Print the Jasper report from button or wizard:
 You can print the report from button or wizard by creating a method that returns a dictionary with the type of ir.actions.the report, report_name, and report_type as Jasper.
