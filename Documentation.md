@@ -23,8 +23,7 @@
 ## Design report in Jasper Studio
 ### Create a Data Adapter
 1. Now we will design our report in Jasper Studio. First, we will create a Data Adapter in Jasper Studio.
-
-![JASPER STUDIO](https://image.ibb.co/cnf3gJ/Jasper_Studio_1.png)
+![JASPER STUDIO](https://image.ibb.co/g9exTy/Jasper_Studio_1.png)
 
 ![DATA ADAPTER](https://image.ibb.co/fc3nad/Jasper_Studio_29.png)
 
@@ -42,11 +41,11 @@
 
 ![CREATE REPORT BUTTON](https://image.ibb.co/gvzh8y/Jasper_Studio_30.png)
 
-![NEW REPORT WIZARD](https://image.ibb.co/jLgb1J/Jasper_Studio_4.png)
+![NEW REPORT WIZARD](https://image.ibb.co/dru9ad/Jasper_Studio_4.png)
 
 2. Give the report file name and save path and click on Next.
 
-![REPORT NAME](https://image.ibb.co/m69UMJ/Jasper_Studio_5.png)
+![REPORT NAME](https://image.ibb.co/fMkt1J/Jasper_Studio_5.png)
 
 3. Select the Data Adapter which we created and double click on the record in the node (this will get all the fields of the record) and click on Next.
 
@@ -54,11 +53,11 @@
 
 4. Now add the fields which you want in your report and click on Next.
 
-![FIELDS](https://image.ibb.co/fO1Xad/Jasper_Studio_7.png)
+![FIELDS](https://image.ibb.co/ktz9ad/Jasper_Studio_7.png)
 
 5. Select the fields that you want to be in a Group (this step is optional) and click Next.
 
-![GROUP BY](https://image.ibb.co/ddpUMJ/Jasper_Studio_8.png)
+![GROUP BY](https://image.ibb.co/mVf48y/Jasper_Studio_8.png)
 
 6. As you can see, now our report has been created click on Finish.
 
@@ -70,7 +69,7 @@
 
 8. You can drag and drop palettes available on the right sidebar.
 
-![PALLET](https://image.ibb.co/b4XG1J/Jasper_Studio_11.png)
+![PALLET](https://image.ibb.co/jMRY1J/Jasper_Studio_11.png)
 
 9. You can drag and drop fields which you have selected from data adapter.
 
@@ -78,7 +77,7 @@
 
 10. Design the report and save it as “.jrxml” format.
 
-![REPORT DESIGN](https://image.ibb.co/nynigJ/Jasper_Studio_13.png)
+![REPORT DESIGN](https://image.ibb.co/cC51MJ/Jasper_Studio_13.png)
 
 ## Print Jasper Report
 1. Now from Odoo interface, go to Settings -> Jasper Reports -> Jasper Reports.
@@ -87,11 +86,11 @@
 
 2.  Create a new record and fill the appropriate fields. Jasper Report gives the feature that you can print the report in many formats available in Jasper Output field.
 
-![JASPER FROM VIEW](https://image.ibb.co/cRPJFd/Jasper_Studio_15.png)
+![JASPER FROM VIEW](https://image.ibb.co/n7UaFd/Jasper_Studio_15.png)
 
 3. Attach the jrxml file and set Default to True in order to make it a default report.
 
-![ATTACH jrxml FILE](https://image.ibb.co/gCipMJ/Jasper_Studio_16.png)
+![ATTACH jrxml FILE](https://image.ibb.co/m0Mpad/Jasper_Studio_16.png)
 
 4. Save the record and go to the Sale Order and open the record that you want to print the report for and click on the print menu. 
 
@@ -111,7 +110,7 @@ The following steps demonstrate how to create a Jasper Report with relational fi
 
 2. Now create Data Adapter in Jasper Studio with this XML data template.
 
-![DATA ADAPTER](https://image.ibb.co/m69UMJ/Jasper_Studio_5.png)
+![DATA ADAPTER](https://image.ibb.co/fMkt1J/Jasper_Studio_5.png)
 ![DATA ADAPTER](https://image.ibb.co/fk8OgJ/Jasper_Studio_6.png)
 
 3. Create a new JasperReport with this Data Adapter and add the fields. (It will not show relational fields at the time).
@@ -133,7 +132,7 @@ In Jasper Report, when you try to print the float value, it will be printed in 0
 
 1. Go to Jasper Studio and double click on the field that you want to convert into the float. It will open Expression editor of the field.
 
-![EXPRESSION EDITOR](https://image.ibb.co/eNbLTy/Jasper_Studio_23.png)
+![EXPRESSION EDITOR](https://image.ibb.co/kmfnTy/Jasper_Studio_23.png)
 
 2. Now to convert it to a float value, we have to replace it with<br/>
 _**Float.valueOf( $F{ field_name} )**_<br/>
@@ -159,7 +158,7 @@ This error can be resolved by 2 ways
 **Windows -> Preferences -> Jaspersoft Studio -> Compatibility** \
 And set Version to **JasperReport 3.5.1**
 
-![JASPER STUDIO CONFIGURATION](https://image.ibb.co/cmk0vd/Jasper_Studio_26.png)
+![JASPER STUDIO CONFIGURATION](https://image.ibb.co/nm76MJ/Jasper_Studio_26.png)
 
 ## Print the Jasper report from button or wizard:
 You can print the report from button or wizard by creating a method that returns a dictionary with the type of ir.actions.the report, report_name, and report_type as Jasper.
@@ -227,7 +226,7 @@ data = {}
 ```
 5. The output of the report is:
 
-![REPORT OUTPUT](https://image.ibb.co/jkWn8y/jasper_print_with_parameter_1.png)
+![REPORT OUTPUT](https://image.ibb.co/fXwmoy/jasper_print_with_parameter_1.png)
 
 # Tips and Tricks:
 In Jasper Studio, there are bands as shown below
