@@ -94,11 +94,11 @@
 
 4. Save the record and go to the Sale Order and open the record that you want to print the report for and click on the print menu. 
 
-![SAVE RECORD](https://image.ibb.co/hu978y/Jasper_Studio_17.png)
+![SAVE RECORD](https://image.ibb.co/ePipS8/Jasper_Studio_17.png)
 
 5. You will find the option there with the name you defined for report click on that option and the report will be printed as per given format.
 
-![PRINT REPORT](https://image.ibb.co/hfLQvd/Jasper_Studio_18.png)
+![PRINT REPORT](https://image.ibb.co/itkxEo/Jasper_Studio_18.png)
 
 # Issues and Solutions:
 ## Creating Jasper Report with relation fields:
@@ -124,7 +124,7 @@ The following steps demonstrate how to create a Jasper Report with relational fi
 
 5. Here you can see all the fields including relational fields too. You can drag the required field and drop it to the fields tab given below it. The below panel shows the fields which were included at the time of creating the report from the data adapter
 
-![DATA DESIGN](https://image.ibb.co/eSwn8y/Jasper_Studio_22.png)
+![DATA DESIGN](https://image.ibb.co/nAcSEo/Jasper_Studio_22.png)
 
 6. Now you can use these fields in your report.
 ## Print Float values in the report:
