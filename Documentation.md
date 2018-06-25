@@ -49,7 +49,7 @@
 
 3. Select the Data Adapter which we created and double click on the record in the node (this will get all the fields of the record) and click on Next.
 
-![DATA SOURCE](https://image.ibb.co/fk8OgJ/Jasper_Studio_6.png)
+![DATA SOURCE](https://image.ibb.co/m6XDLT/Jasper_Studio_6.png)
 
 4. Now add the fields which you want in your report and click on Next.
 
@@ -111,7 +111,7 @@ The following steps demonstrate how to create a Jasper Report with relational fi
 2. Now create Data Adapter in Jasper Studio with this XML data template.
 
 ![DATA ADAPTER](https://image.ibb.co/fMkt1J/Jasper_Studio_5.png)
-![DATA ADAPTER](https://image.ibb.co/fk8OgJ/Jasper_Studio_6.png)
+![DATA ADAPTER](https://image.ibb.co/m6XDLT/Jasper_Studio_6.png)
 
 3. Create a new JasperReport with this Data Adapter and add the fields. (It will not show relational fields at the time).
 
