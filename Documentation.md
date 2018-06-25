@@ -231,7 +231,7 @@ data = {}
 # Tips and Tricks:
 In Jasper Studio, there are bands as shown below
 
-![JASPER STUDIO BANDS](https://image.ibb.co/bE6LTy/Jasper_Studio_27.png)
+![JASPER STUDIO BANDS](https://image.ibb.co/bUuw78/Jasper_Studio_27.png)
 
 By default, the record in detail band is set to be repeated so if want to print the record which has more than one value than you have to put it in Detail 1 band.
 
