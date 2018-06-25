@@ -8,7 +8,7 @@
 * After installing the jasper_reports module, from Odoo interface, go to 
 * Company -> Jasper Configuration and add your Java executable path there.
 
-![JAVA PATH](https://github.com/JayVora-SerpentCS/Jasperreports_odoo/blob/11.0/jasper_reports/static/description/java_path.png)
+![JAVA PATH](https://image.ibb.co/gZsAZo/Dashboard_Odoo.png)
 
 # Example :
 # Creating Jasper Report for Sale Order:
